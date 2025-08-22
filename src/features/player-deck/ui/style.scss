@@ -1,0 +1,28 @@
+.player-deck {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    height: 150px;
+    padding: 20px;
+    perspective: 1000px;
+}
+
+.card-wrapper {
+    transition: transform 0.3s ease;
+    margin: 0 -15px;
+    position: relative;
+    z-index: calc(var(--index) + 1);
+}
+
+.card-wrapper:hover {
+    transform: translateY(-20px) rotate(0deg) !important;
+    z-index: 100;
+}
+
+.player-deck .card-wrapper:nth-child(n) {
+    --index: attr(data-index number);
+}

@@ -1,0 +1,26 @@
+.page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #2c3e50;
+    font-family: Arial, sans-serif;
+    position: relative;
+    background-image: url('../../../shared/assets/images/patterns/cards.png');
+
+    &::before {
+        content: '';
+        display: block;
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        top: 0;
+        background-color: #000;
+        opacity: .3;
+    }
+}
+
+.content {
+    position: relative;
+}

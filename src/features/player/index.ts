@@ -1,0 +1,1 @@
+export { OpponentPlayer } from './ui/OpponentPlayer'

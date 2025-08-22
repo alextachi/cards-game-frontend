@@ -1,0 +1,28 @@
+.login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+    font-family: Arial, sans-serif;
+    color: #ecf0f1;
+
+    position: relative;
+    background-image: url('../../../../shared/assets/images/patterns/cards.png');
+
+    &::before {
+        content: '';
+        display: block;
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        top: 0;
+        background-color: #000;
+        opacity: .3;
+    }
+}
+
+.content {
+    position: relative;
+}

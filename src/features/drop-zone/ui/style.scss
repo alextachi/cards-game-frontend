@@ -1,0 +1,38 @@
+.drop-zone {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    justify-self: center;
+
+    &__area {
+        width: 60vw;
+        height: 40vh;
+        border: 2px dashed #ccc;
+        border-radius: 12px;
+        display: flex;
+        gap: 8px;
+        align-items: center;
+        justify-content: center;
+        background: rgba(255, 255, 255, 0.1);
+        transition: all 0.3s ease;
+
+        &:hover {
+            border-color: #666;
+            background: rgba(255, 255, 255, 0.2);
+        }
+    }
+
+    &__placeholder {
+        color: #ccc;
+        font-size: 14px;
+        text-align: center;
+    }
+
+    &__card {}
+
+    &__card {
+        position: relative;
+    }
+}
